@@ -1,0 +1,8 @@
+BHP Lab — Actividades y noticias
+
+1. Descomprime el ZIP.
+2. Sube los archivos HTML y las ocho imágenes WEBP directamente a la raíz del repositorio AGO-Sci/Lab-biomecanica.
+3. Las dos páginas usan paginas.css y los logotipos que ya están en el repositorio.
+4. Visita https://ago-sci.github.io/Lab-biomecanica/actividades.html
+5. Para añadir la opción Actividades a todos los menús existentes, hace falta editar los menús de las páginas actuales en una segunda etapa. Las nuevas páginas ya incluyen esa opción.
+6. Verifica que cuentas con autorización de publicación para las personas fotografiadas.
