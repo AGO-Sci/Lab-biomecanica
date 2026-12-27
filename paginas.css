@@ -34,3 +34,37 @@
   .header .logo { flex-basis: 272px !important; width: 272px !important; max-width: 272px !important; height: 87px !important; background-size: 191px auto !important; background-position: 9px center !important; }
   .header .logo::after { width: 52px; height: 55px; right: 10px; top: 16px; }
 }
+
+/* Identidad chilena: banner Andes solo en Inicio y Actividades.
+   Se conserva la fotografia original sin aplicar filtros. */
+.home-hero::after,
+.activity-main > .mast::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: clamp(165px, 20vw, 285px);
+  background-image: url("banner-andes.webp");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-top: 3px solid rgba(116, 215, 228, .55);
+  border-bottom: 3px solid rgba(116, 215, 228, .25);
+}
+.home-hero::after {
+  margin-top: 90px;
+  margin-bottom: -100px;
+}
+.activity-main > .mast::after {
+  margin-top: 64px;
+  margin-bottom: -90px;
+}
+@media (max-width: 850px) {
+  .home-hero::after {
+    margin-top: 65px;
+    margin-bottom: -65px;
+  }
+  .activity-main > .mast::after {
+    margin-top: 45px;
+    margin-bottom: -60px;
+  }
+}
