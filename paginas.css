@@ -35,10 +35,10 @@
   .header .logo::after { width: 52px; height: 55px; right: 10px; top: 16px; }
 }
 
-/* Identidad chilena: banner Andes solo en Inicio y Actividades.
+/* Identidad chilena: banner Andes en todas las secciones.
    Se conserva la fotografia original sin aplicar filtros. */
 .home-hero::after,
-.activity-main > .mast::after {
+.mast::after {
   content: "";
   display: block;
   width: 100%;
@@ -54,7 +54,7 @@
   margin-top: 90px;
   margin-bottom: -100px;
 }
-.activity-main > .mast::after {
+.mast::after {
   margin-top: 64px;
   margin-bottom: -90px;
 }
@@ -63,7 +63,7 @@
     margin-top: 65px;
     margin-bottom: -65px;
   }
-  .activity-main > .mast::after {
+  .mast::after {
     margin-top: 45px;
     margin-bottom: -60px;
   }
