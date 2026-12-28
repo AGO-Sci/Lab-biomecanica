@@ -1,1 +1,147 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Innovación y desarrollo tecnológico del Laboratorio de Biomecánica UCEN"><link rel="stylesheet" href="paginas.css"><title>Innovación | Lab UCEN</title></head><body data-page="innovacion"><div id="app"></div><script src="paginas.js"></script></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Innovación tecnológica del BHP Lab: modelamiento e impresión 3D, KIT REHABRIDGE y UBe-Control. Universidad Central de Chile.">
+<title>Innovación | BHP Lab</title>
+<link rel="stylesheet" href="paginas.css">
+<style>
+.innovation-page{background:#f5f9fc}
+.innovation-intro{padding:60px 0 36px}
+.innovation-lead{font-size:19px;line-height:1.85;color:#476579;max-width:950px;margin:0}
+.innovation-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:29px}
+.innovation-index a{display:flex;gap:13px;align-items:center;background:#fff;border:1px solid #d6e6ed;border-radius:14px;padding:20px;color:#1c4d67;font-weight:750;box-shadow:0 4px 18px #0d35450a}
+.innovation-index a:hover{border-color:#24a4b3}
+.innovation-index span{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:#e2f8f9;color:#087d92;font-weight:900}
+.innovation-section{padding:58px 0;border-top:1px solid #dbe7ed;scroll-margin-top:165px}
+.innovation-section:nth-of-type(odd){background:#eef6f9}
+.innovation-header{max-width:900px;margin-bottom:25px}
+.innovation-eyebrow{display:inline-block;font-size:12px;letter-spacing:2px;font-weight:850;color:#008a9d;text-transform:uppercase;margin-bottom:12px}
+.innovation-header h2{font-size:clamp(29px,3.8vw,43px);line-height:1.17;color:#122e45;letter-spacing:-1px;margin:0 0 14px}
+.innovation-header p,.innovation-text p{font-size:16px;color:#4c697b;line-height:1.85;margin:0 0 17px}
+.innovation-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(285px,.9fr);gap:30px;align-items:start}
+.innovation-panel{background:#fff;border:1px solid #d6e5ec;border-radius:18px;padding:26px;box-shadow:0 8px 26px #0e31450b}
+.innovation-panel h3{font-size:19px;color:#173a50;margin:0 0 14px}
+.innovation-panel ul{margin:0;padding-left:20px;color:#4b697b;line-height:1.8}
+.innovation-panel li+li{margin-top:8px}
+.innovation-chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0}
+.innovation-chip{font-size:12px;font-weight:750;border-radius:99px;background:#e2f4f6;color:#0b7184;padding:8px 13px}
+.innovation-art{background:linear-gradient(135deg,#0a2338,#13485b);border-radius:20px;min-height:250px;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;color:#c6f4f4;overflow:hidden;border:1px solid #39677c}
+.innovation-art svg{width:min(100%,300px);height:170px}
+.innovation-art p{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#a7dfe5;text-align:center;line-height:1.6;margin:0}
+.innovation-photo-placeholder{margin-top:18px;padding:18px;border:1px dashed #8fb3c4;background:#f1f7fa;border-radius:12px;color:#5b7380;font-size:13px;line-height:1.65;text-align:center}
+.innovation-timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+.innovation-step{padding:18px;background:#fff;border-radius:14px;border:1px solid #d5e5eb}
+.innovation-step strong{display:block;font-size:14px;color:#0a758a;margin-bottom:7px}
+.innovation-step span{font-size:13px;color:#557184;line-height:1.6}
+.innovation-note{margin:34px 0 0;padding:21px 24px;background:#e7f4f8;border-left:4px solid #25afbb;border-radius:0 11px 11px 0;color:#405f6e;font-size:14px;line-height:1.75}
+.innovation-footer{background:#091b30;color:#bfd2dd;padding:27px 0;font-size:13px}
+.innovation-footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:830px){.innovation-index{grid-template-columns:1fr}.innovation-layout{grid-template-columns:1fr}.innovation-section{scroll-margin-top:225px}.innovation-timeline{grid-template-columns:1fr}}
+@media(max-width:500px){.innovation-intro{padding:40px 0 22px}.innovation-section{padding:42px 0}.innovation-art{min-height:200px}}
+</style>
+</head>
+<body>
+<header class="header"><div class="container header-inner">
+<a class="logo" href="index.html" aria-label="BHP Lab, Universidad Central de Chile">BHP Lab<small>UNIVERSIDAD CENTRAL DE CHILE</small></a>
+<nav class="nav" aria-label="Main navigation">
+<a href="index.html" data-nav="home">Inicio</a><a href="investigacion.html" data-nav="research">Investigación</a><a href="tecnologia.html" data-nav="technology">Tecnología</a><a href="equipo.html" data-nav="team">Equipo</a><a href="innovacion.html" aria-current="page" data-nav="innovation">Innovación</a><a href="actividades.html" data-nav="activities">Actividades</a><a href="contacto.html" data-nav="contact">Contacto</a>
+</nav><button class="language" type="button" id="lang" aria-label="Change language">ES / EN</button>
+</div></header>
+<main class="innovation-page">
+<section class="mast"><div class="container">
+<div class="kicker" data-t="kicker">INNOVACIÓN · DESARROLLO TECNOLÓGICO</div>
+<h1 data-t="title">De los datos del movimiento a soluciones para la salud.</h1>
+<p data-t="subtitle">Integramos biomecánica, modelamiento computacional, fabricación digital y tecnologías accesibles para explorar nuevas herramientas de evaluación y rehabilitación.</p>
+</div></section>
+<section class="innovation-intro"><div class="container">
+<p class="innovation-lead" data-t="intro">La innovación en BHP Lab surge de preguntas clínicas y científicas concretas. Diseñamos, construimos y evaluamos prototipos que vinculan la medición del movimiento humano con soluciones tecnológicas, fomentando el aprendizaje interdisciplinario y la transferencia de conocimiento.</p>
+<div class="innovation-index">
+<a href="#modelado"><span>01</span><span data-t="nav3d">Modelamiento computacional e impresión 3D</span></a>
+<a href="#rehabridge"><span>02</span><span>KIT REHABRIDGE</span></a>
+<a href="#ube"><span>03</span><span>UBe-Control</span></a>
+</div></div></section>
+<section id="modelado" class="innovation-section"><div class="container">
+<div class="innovation-header"><span class="innovation-eyebrow" data-t="line1">LÍNEA 01 · FABRICACIÓN DIGITAL</span><h2 data-t="title3d">Modelamiento computacional e impresión 3D</h2>
+<p data-t="lead3d">Transformamos información anatómica y biomecánica en modelos digitales y objetos físicos que apoyan la investigación, la enseñanza y el desarrollo de prototipos.</p></div>
+<div class="innovation-layout"><div class="innovation-text">
+<p data-t="body3d1">A partir de imágenes médicas —como tomografía computarizada (TAC) y resonancia magnética (RM)— es posible segmentar estructuras anatómicas, reconstruir su geometría tridimensional y generar modelos digitales para explorar relaciones espaciales, planificar análisis y comunicar fenómenos complejos. La calidad y el uso de cada modelo dependen del protocolo de adquisición, la segmentación y su verificación.</p>
+<p data-t="body3d2">El laboratorio desarrolla modelos anatómicos y prototipos personalizados mediante herramientas de diseño asistido por computador y fabricación aditiva. Entre las aplicaciones se encuentran la representación de estructuras óseas y alteraciones musculoesqueléticas, recursos didácticos, soportes funcionales experimentales y piezas para evaluar conceptos de diseño.</p>
+<div class="innovation-chip-row"><span class="innovation-chip" data-t="tag3d1">TAC y RM</span><span class="innovation-chip" data-t="tag3d2">Segmentación y reconstrucción 3D</span><span class="innovation-chip" data-t="tag3d3">Diseño computacional</span><span class="innovation-chip" data-t="tag3d4">Prototipado e impresión 3D</span></div></div>
+<div><div class="innovation-art" aria-label="Esquema ilustrativo abstracto de geometría tridimensional">
+<svg viewBox="0 0 300 170" role="img" aria-hidden="true" fill="none" stroke-linejoin="round"><g stroke="#76d8df" stroke-width="2"><path d="M60 93 140 49 219 91 140 135Z"/><path d="M60 93V48L140 5 219 49V91M140 49V5M140 49V135M219 49 140 93 60 48"/><path d="M60 48 140 93 219 49" opacity=".45"/></g><g fill="#d3ad6a"><circle cx="60" cy="48" r="5"/><circle cx="140" cy="5" r="5"/><circle cx="219" cy="91" r="5"/><circle cx="140" cy="135" r="5"/></g><path d="M238 126c16-19 22-45 14-66M242 139c20-14 36-27 44-45" stroke="#b2d6e3" stroke-width="1" stroke-dasharray="4 5"/></svg>
+<p data-t="art3d">IMÁGENES MÉDICAS · MODELOS DIGITALES · PROTOTIPOS</p></div><div class="innovation-photo-placeholder" data-t="photos3d">Espacio reservado para fotografías de modelos anatómicos, segmentaciones y piezas impresas en el laboratorio.</div></div></div>
+</div></section>
+<section id="rehabridge" class="innovation-section"><div class="container">
+<div class="innovation-header"><span class="innovation-eyebrow" data-t="line2">LÍNEA 02 · REHABILITACIÓN PERSONALIZADA</span><h2>KIT REHABRIDGE</h2>
+<p data-t="leadrehab">Un sistema físico-digital en desarrollo que combina soportes personalizados fabricados mediante impresión 3D con evaluación funcional accesible a través de teléfonos inteligentes.</p></div>
+<div class="innovation-layout"><div class="innovation-text">
+<p data-t="rehab1">REHABRIDGE nace para abordar desafíos funcionales después de cirugías complejas de salvataje de extremidad inferior, especialmente en personas con reconstrucción femoral mediante megaprótesis. Su componente físico contempla realces, plantillas y soportes modulares personalizados, diseñados para explorar ajustes progresivos de apoyo y simetría funcional.</p>
+<p data-t="rehab2">Su componente digital utiliza las capacidades del teléfono inteligente —sensores inerciales y análisis de imágenes— para registrar pruebas de equilibrio, marcha y postura. La aplicación permite organizar evaluaciones y generar reportes que faciliten el seguimiento del desempeño a lo largo del proceso de rehabilitación.</p>
+<p data-t="rehab3">El proyecto se desarrolla con colaboración del Instituto Traumatológico de Santiago y obtuvo financiamiento del Fondo de Innovación y Transferencia (FIT) 2026 de la Universidad Central. Sus prototipos y procedimientos continúan en evaluación técnica y clínica; no constituyen un dispositivo médico validado o certificado.</p>
+<div class="innovation-timeline"><div class="innovation-step"><strong data-t="step1t">Evaluar</strong><span data-t="step1d">Caracterizar marcha, equilibrio y desempeño funcional.</span></div><div class="innovation-step"><strong data-t="step2t">Personalizar</strong><span data-t="step2d">Diseñar y fabricar componentes adaptados a la persona.</span></div><div class="innovation-step"><strong data-t="step3t">Reevaluar</strong><span data-t="step3d">Comparar registros para apoyar el seguimiento.</span></div></div></div>
+<div><div class="innovation-panel"><h3 data-t="rehabComponents">Componentes del proyecto</h3><ul><li data-t="rehabC1">Plantillas, realces y soportes modulares impresos en 3D.</li><li data-t="rehabC2">Aplicación móvil para pruebas funcionales y registro estructurado.</li><li data-t="rehabC3">Análisis de señales, estimación postural y generación de reportes.</li><li data-t="rehabC4">Investigación aplicada junto a equipos clínicos.</li></ul></div><div class="innovation-photo-placeholder" data-t="photosRehab">Espacio reservado para imágenes del kit físico, la aplicación móvil y las actividades de prototipado.</div></div></div>
+</div></section>
+<section id="ube" class="innovation-section"><div class="container">
+<div class="innovation-header"><span class="innovation-eyebrow" data-t="line3">LÍNEA 03 · TECNOLOGÍA INTERACTIVA</span><h2>UBe-Control</h2>
+<p data-t="leadube">Tecnología portátil y de bajo costo orientada a la evaluación y la retroalimentación del control postural mediante interacción en tiempo real.</p></div>
+<div class="innovation-layout"><div class="innovation-text">
+<p data-t="ube1">UBe-Control es una iniciativa desarrollada en el marco de Semillas de Innovación UCEN 2025, con participación de estudiantes de Kinesiología. Busca acercar herramientas tecnológicas de evaluación y entrenamiento del equilibrio a contextos clínicos, formativos y comunitarios.</p>
+<p data-t="ube2">El concepto integra sensores inerciales para detectar cambios de orientación corporal y una interfaz visual interactiva que responde a los movimientos del usuario. A través de tareas y desafíos lúdicos, el sistema explora cómo la retroalimentación inmediata puede apoyar el aprendizaje motor y la participación en ejercicios de control postural.</p>
+<p data-t="ube3">La iniciativa se enfoca especialmente en personas mayores y otros grupos con desafíos de equilibrio. Se presenta como desarrollo tecnológico experimental: su utilidad clínica y sus efectos sobre la prevención de caídas requieren estudios específicos de validación y efectividad.</p>
+<div class="innovation-chip-row"><span class="innovation-chip" data-t="ubeTag1">Sensores inerciales</span><span class="innovation-chip" data-t="ubeTag2">Retroalimentación en tiempo real</span><span class="innovation-chip" data-t="ubeTag3">Interacción lúdica</span><span class="innovation-chip" data-t="ubeTag4">Accesibilidad</span></div></div>
+<div><div class="innovation-panel"><h3 data-t="ubeFocus">Del movimiento a la interacción</h3><ul><li data-t="ubeC1">Registrar cambios de orientación durante tareas de equilibrio.</li><li data-t="ubeC2">Traducir el movimiento corporal en respuestas visuales interactivas.</li><li data-t="ubeC3">Explorar desafíos ajustables para el entrenamiento postural.</li><li data-t="ubeC4">Favorecer soluciones reproducibles y de costo accesible.</li></ul></div><div class="innovation-photo-placeholder" data-t="photosUbe">Espacio reservado para fotografías del prototipo, sensores y demostraciones de UBe-Control.</div></div></div>
+</div></section>
+<section class="innovation-section"><div class="container"><h2 data-t="closingTitle" style="font-size:clamp(26px,3.3vw,37px);color:#142f46;margin:0 0 15px">Innovar desde la investigación y la colaboración</h2><p class="innovation-lead" data-t="closingText">Estas iniciativas reflejan una forma de trabajo que conecta necesidades reales, formación de estudiantes, capacidades instrumentales y desarrollo tecnológico. Nuestro propósito es generar conocimiento y prototipos que puedan avanzar hacia evaluaciones rigurosas y aplicaciones pertinentes para las personas y los servicios de salud.</p><p class="innovation-note" data-t="status">Los proyectos descritos incluyen tecnologías en desarrollo y prototipos de investigación. Sus aplicaciones clínicas dependen de evaluación, validación y de los requisitos regulatorios correspondientes.</p></div></section>
+</main><footer class="innovation-footer"><div class="container"><span>© 2026 · BHP Lab · Universidad Central de Chile</span><span data-t="footer">Laboratorio de Biomecánica y Desempeño Humano</span></div></footer>
+<script>
+const navNames={es:{home:"Inicio",research:"Investigación",technology:"Tecnología",team:"Equipo",innovation:"Innovación",activities:"Actividades",contact:"Contacto"},en:{home:"Home",research:"Research",technology:"Technology",team:"Team",innovation:"Innovation",activities:"Activities",contact:"Contact"}};
+const translations={
+es:{
+kicker:"INNOVACIÓN · DESARROLLO TECNOLÓGICO",title:"De los datos del movimiento a soluciones para la salud.",subtitle:"Integramos biomecánica, modelamiento computacional, fabricación digital y tecnologías accesibles para explorar nuevas herramientas de evaluación y rehabilitación.",
+intro:"La innovación en BHP Lab surge de preguntas clínicas y científicas concretas. Diseñamos, construimos y evaluamos prototipos que vinculan la medición del movimiento humano con soluciones tecnológicas, fomentando el aprendizaje interdisciplinario y la transferencia de conocimiento.",
+nav3d:"Modelamiento computacional e impresión 3D",line1:"LÍNEA 01 · FABRICACIÓN DIGITAL",title3d:"Modelamiento computacional e impresión 3D",lead3d:"Transformamos información anatómica y biomecánica en modelos digitales y objetos físicos que apoyan la investigación, la enseñanza y el desarrollo de prototipos.",
+body3d1:"A partir de imágenes médicas —como tomografía computarizada (TAC) y resonancia magnética (RM)— es posible segmentar estructuras anatómicas, reconstruir su geometría tridimensional y generar modelos digitales para explorar relaciones espaciales, planificar análisis y comunicar fenómenos complejos. La calidad y el uso de cada modelo dependen del protocolo de adquisición, la segmentación y su verificación.",
+body3d2:"El laboratorio desarrolla modelos anatómicos y prototipos personalizados mediante herramientas de diseño asistido por computador y fabricación aditiva. Entre las aplicaciones se encuentran la representación de estructuras óseas y alteraciones musculoesqueléticas, recursos didácticos, soportes funcionales experimentales y piezas para evaluar conceptos de diseño.",
+tag3d1:"TAC y RM",tag3d2:"Segmentación y reconstrucción 3D",tag3d3:"Diseño computacional",tag3d4:"Prototipado e impresión 3D",art3d:"IMÁGENES MÉDICAS · MODELOS DIGITALES · PROTOTIPOS",photos3d:"Espacio reservado para fotografías de modelos anatómicos, segmentaciones y piezas impresas en el laboratorio.",
+line2:"LÍNEA 02 · REHABILITACIÓN PERSONALIZADA",leadrehab:"Un sistema físico-digital en desarrollo que combina soportes personalizados fabricados mediante impresión 3D con evaluación funcional accesible a través de teléfonos inteligentes.",
+rehab1:"REHABRIDGE nace para abordar desafíos funcionales después de cirugías complejas de salvataje de extremidad inferior, especialmente en personas con reconstrucción femoral mediante megaprótesis. Su componente físico contempla realces, plantillas y soportes modulares personalizados, diseñados para explorar ajustes progresivos de apoyo y simetría funcional.",
+rehab2:"Su componente digital utiliza las capacidades del teléfono inteligente —sensores inerciales y análisis de imágenes— para registrar pruebas de equilibrio, marcha y postura. La aplicación permite organizar evaluaciones y generar reportes que faciliten el seguimiento del desempeño a lo largo del proceso de rehabilitación.",
+rehab3:"El proyecto se desarrolla con colaboración del Instituto Traumatológico de Santiago y obtuvo financiamiento del Fondo de Innovación y Transferencia (FIT) 2026 de la Universidad Central. Sus prototipos y procedimientos continúan en evaluación técnica y clínica; no constituyen un dispositivo médico validado o certificado.",
+step1t:"Evaluar",step1d:"Caracterizar marcha, equilibrio y desempeño funcional.",step2t:"Personalizar",step2d:"Diseñar y fabricar componentes adaptados a la persona.",step3t:"Reevaluar",step3d:"Comparar registros para apoyar el seguimiento.",
+rehabComponents:"Componentes del proyecto",rehabC1:"Plantillas, realces y soportes modulares impresos en 3D.",rehabC2:"Aplicación móvil para pruebas funcionales y registro estructurado.",rehabC3:"Análisis de señales, estimación postural y generación de reportes.",rehabC4:"Investigación aplicada junto a equipos clínicos.",photosRehab:"Espacio reservado para imágenes del kit físico, la aplicación móvil y las actividades de prototipado.",
+line3:"LÍNEA 03 · TECNOLOGÍA INTERACTIVA",leadube:"Tecnología portátil y de bajo costo orientada a la evaluación y la retroalimentación del control postural mediante interacción en tiempo real.",
+ube1:"UBe-Control es una iniciativa desarrollada en el marco de Semillas de Innovación UCEN 2025, con participación de estudiantes de Kinesiología. Busca acercar herramientas tecnológicas de evaluación y entrenamiento del equilibrio a contextos clínicos, formativos y comunitarios.",
+ube2:"El concepto integra sensores inerciales para detectar cambios de orientación corporal y una interfaz visual interactiva que responde a los movimientos del usuario. A través de tareas y desafíos lúdicos, el sistema explora cómo la retroalimentación inmediata puede apoyar el aprendizaje motor y la participación en ejercicios de control postural.",
+ube3:"La iniciativa se enfoca especialmente en personas mayores y otros grupos con desafíos de equilibrio. Se presenta como desarrollo tecnológico experimental: su utilidad clínica y sus efectos sobre la prevención de caídas requieren estudios específicos de validación y efectividad.",
+ubeTag1:"Sensores inerciales",ubeTag2:"Retroalimentación en tiempo real",ubeTag3:"Interacción lúdica",ubeTag4:"Accesibilidad",
+ubeFocus:"Del movimiento a la interacción",ubeC1:"Registrar cambios de orientación durante tareas de equilibrio.",ubeC2:"Traducir el movimiento corporal en respuestas visuales interactivas.",ubeC3:"Explorar desafíos ajustables para el entrenamiento postural.",ubeC4:"Favorecer soluciones reproducibles y de costo accesible.",photosUbe:"Espacio reservado para fotografías del prototipo, sensores y demostraciones de UBe-Control.",
+closingTitle:"Innovar desde la investigación y la colaboración",closingText:"Estas iniciativas reflejan una forma de trabajo que conecta necesidades reales, formación de estudiantes, capacidades instrumentales y desarrollo tecnológico. Nuestro propósito es generar conocimiento y prototipos que puedan avanzar hacia evaluaciones rigurosas y aplicaciones pertinentes para las personas y los servicios de salud.",status:"Los proyectos descritos incluyen tecnologías en desarrollo y prototipos de investigación. Sus aplicaciones clínicas dependen de evaluación, validación y de los requisitos regulatorios correspondientes.",footer:"Laboratorio de Biomecánica y Desempeño Humano"
+},
+en:{
+kicker:"INNOVATION · TECHNOLOGY DEVELOPMENT",title:"From movement data to health solutions.",subtitle:"We connect biomechanics, computational modeling, digital fabrication, and accessible technologies to explore new tools for assessment and rehabilitation.",
+intro:"Innovation at BHP Lab begins with concrete clinical and scientific questions. We design, build, and evaluate prototypes linking human movement measurement with technological solutions, fostering interdisciplinary education and knowledge transfer.",
+nav3d:"Computational modeling and 3D printing",line1:"AREA 01 · DIGITAL FABRICATION",title3d:"Computational modeling and 3D printing",lead3d:"We turn anatomical and biomechanical information into digital models and physical objects supporting research, education, and prototyping.",
+body3d1:"Medical imaging —including computed tomography (CT) and magnetic resonance imaging (MRI)— can be used to segment anatomical structures, reconstruct three-dimensional geometry, and create digital models to explore spatial relationships, plan analyses, and communicate complex phenomena. The quality and intended use of each model depend on image acquisition, segmentation, and verification.",
+body3d2:"Our laboratory develops anatomical models and customized prototypes using computer-aided design and additive manufacturing. Applications include representations of bones and musculoskeletal conditions, teaching resources, experimental functional supports, and components for testing design concepts.",
+tag3d1:"CT and MRI",tag3d2:"Segmentation and 3D reconstruction",tag3d3:"Computational design",tag3d4:"3D prototyping and printing",art3d:"MEDICAL IMAGING · DIGITAL MODELS · PROTOTYPES",photos3d:"Space reserved for photographs of anatomical models, segmented reconstructions, and 3D-printed laboratory pieces.",
+line2:"AREA 02 · PERSONALIZED REHABILITATION",leadrehab:"A physical-digital system under development, combining personalized 3D-printed supports with accessible smartphone-based functional assessment.",
+rehab1:"REHABRIDGE addresses functional challenges following complex lower-limb limb-salvage surgery, especially femoral reconstruction with megaprostheses. Its physical component includes customizable modular lifts, insoles, and supports designed to explore progressive adjustments in support and functional symmetry.",
+rehab2:"The digital component draws on smartphone capabilities —inertial sensors and image analysis— to record balance, gait, and posture assessments. The application organizes evaluations and generates reports to support longitudinal follow-up during rehabilitation.",
+rehab3:"The project is developed in collaboration with Instituto Traumatológico in Santiago and received funding from Universidad Central's 2026 Innovation and Transfer Fund (FIT). Its prototypes and procedures remain under technical and clinical evaluation; they are not validated or certified medical devices.",
+step1t:"Assess",step1d:"Characterize gait, balance, and functional performance.",step2t:"Personalize",step2d:"Design and fabricate individually adapted components.",step3t:"Reassess",step3d:"Compare records to support follow-up.",
+rehabComponents:"Project components",rehabC1:"3D-printed modular insoles, lifts, and supports.",rehabC2:"Mobile application for functional testing and structured records.",rehabC3:"Signal analysis, postural estimation, and reporting.",rehabC4:"Applied research with clinical teams.",photosRehab:"Space reserved for images of the physical kit, mobile application, and prototyping activities.",
+line3:"AREA 03 · INTERACTIVE TECHNOLOGY",leadube:"Portable, low-cost technology designed to assess and provide real-time feedback on postural control.",
+ube1:"UBe-Control is an initiative developed through Universidad Central's 2025 Seed Innovation Fund, with participation from Physiotherapy students. It seeks to make balance assessment and training technology more accessible in clinical, educational, and community settings.",
+ube2:"The concept integrates inertial sensors to detect changes in body orientation and an interactive visual interface responsive to the user's movements. Through game-like tasks and challenges, the system explores how immediate feedback may support motor learning and engagement in postural control exercises.",
+ube3:"The initiative primarily focuses on older adults and others facing balance challenges. It remains an experimental technology development: its clinical usefulness and any effect on fall prevention require dedicated validation and effectiveness studies.",
+ubeTag1:"Inertial sensors",ubeTag2:"Real-time feedback",ubeTag3:"Game-based interaction",ubeTag4:"Accessibility",
+ubeFocus:"From movement to interaction",ubeC1:"Record changes in orientation during balance tasks.",ubeC2:"Convert body movement into interactive visual responses.",ubeC3:"Explore adjustable challenges for postural training.",ubeC4:"Promote replicable and affordable solutions.",photosUbe:"Space reserved for photographs of the prototype, sensors, and UBe-Control demonstrations.",
+closingTitle:"Innovation through research and collaboration",closingText:"These initiatives reflect an approach that connects real needs, student training, instrumentation, and technology development. Our goal is to generate knowledge and prototypes that can progress toward rigorous assessment and relevant applications for people and health services.",status:"The projects described include technologies under development and research prototypes. Clinical use depends on evaluation, validation, and applicable regulatory requirements.",footer:"Human Biomechanics and Performance Laboratory"
+}};
+let lang=localStorage.getItem("lab-language")==="en"?"en":"es";
+function render(){document.documentElement.lang=lang;for(const e of document.querySelectorAll("[data-t]")){const v=translations[lang][e.dataset.t];if(v)e.textContent=v}for(const e of document.querySelectorAll("[data-nav]"))e.textContent=navNames[lang][e.dataset.nav];document.getElementById("lang").textContent=lang.toUpperCase()+" / "+(lang==="es"?"EN":"ES");document.title=(lang==="es"?"Innovación":"Innovation")+" | BHP Lab"}
+document.getElementById("lang").addEventListener("click",()=>{lang=lang==="es"?"en":"es";localStorage.setItem("lab-language",lang);render()});render();
+</script>
+</body></html>
